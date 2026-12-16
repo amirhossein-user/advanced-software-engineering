@@ -9,7 +9,7 @@ def add_fruit(available, fruit):
     available.add(fruit)
 
     # برگرداندن پیام موفقیت
-    return f"✅ میوه «{fruit}» ثبت شد."
+    return f" میوه «{fruit}» ثبت شد."
 
 # تابع فروش میوه
 def sell_fruit(available, sold, fruit):
@@ -24,10 +24,10 @@ def sell_fruit(available, sold, fruit):
         sold.add(fruit)
 
         # برگرداندن پیام موفقیت
-        return f"💰 میوه «{fruit}» فروخته شد."
+        return f" میوه «{fruit}» فروخته شد."
 
     # اگر موجود نبود
-    return f"❌ میوه «{fruit}» در انبار نیست."
+    return f" میوه «{fruit}» در انبار نیست."
 
 # تابع برگرداندن مجموعه‌ی میوه‌های موجود
 def get_available(available):
@@ -76,19 +76,19 @@ def run_console():
 
         # نمایش موجود
         elif choice == "3":
-            print("🍏 موجود:", get_available(available_fruits))
+            print(" موجود:", get_available(available_fruits))
 
         # نمایش فروخته‌شده
         elif choice == "4":
-            print("🧾 فروخته:", get_sold(sold_fruits))
+            print(" فروخته:", get_sold(sold_fruits))
 
         # نمایش فروش‌نرفته
         elif choice == "5":
-            print("🚫 فروش‌نرفته:", get_unsold(available_fruits, sold_fruits))
+            print(" فروش‌نرفته:", get_unsold(available_fruits, sold_fruits))
 
         # نمایش همه
         elif choice == "6":
-            print("🧺 همه:", get_all(available_fruits, sold_fruits))
+            print(" همه:", get_all(available_fruits, sold_fruits))
 
         # خروج از سرویس کنسولی
         elif choice == "7":

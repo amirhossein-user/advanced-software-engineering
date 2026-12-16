@@ -1,5 +1,7 @@
 فایل `fruits_manager_explanation.md` را با محتوای زیر بسازید:
 
+405119264- امیرحسین احمدی
+
 ```markdown
 # توضیح کامل کد مدیریت میوه‌ها (Fruits Manager)
 

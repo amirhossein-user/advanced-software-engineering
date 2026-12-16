@@ -24,7 +24,7 @@ def run_gui():
     button_frame.pack_propagate(False)
 
     # برچسب عنوان
-    tk.Label(button_frame, text="🍎 فروشگاه میوه", bg="#34495e",
+    tk.Label(button_frame, text=" فروشگاه میوه", bg="#34495e",
              fg="white", font=("Tahoma", 14, "bold")).pack(pady=15)
 
     # برچسب ورودی
@@ -39,7 +39,7 @@ def run_gui():
     output_frame = tk.Frame(root, bg="#ecf0f1", padx=15, pady=15)
     output_frame.pack(side=tk.RIGHT, fill=tk.BOTH, expand=True)
 
-    tk.Label(output_frame, text="📋 نتیجه عملیات", bg="#ecf0f1",
+    tk.Label(output_frame, text=" نتیجه عملیات", bg="#ecf0f1",
              font=("Tahoma", 13, "bold")).pack(pady=5)
 
     # کادر متنی خروجی
@@ -65,7 +65,7 @@ def run_gui():
             return
         available_fruits.add(fruit)
         entry.delete(0, tk.END)
-        show(f"✅ «{fruit}» ثبت شد.\n\nموجود: {available_fruits}")
+        show(f" «{fruit}» ثبت شد.\n\nموجود: {available_fruits}")
 
     # فروش میوه
     def sell_fruit():
@@ -77,25 +77,25 @@ def run_gui():
             available_fruits.remove(fruit)
             sold_fruits.add(fruit)
             entry.delete(0, tk.END)
-            show(f"💰 «{fruit}» فروخته شد.\n\nموجود: {available_fruits}\nفروخته: {sold_fruits}")
+            show(f" «{fruit}» فروخته شد.\n\nموجود: {available_fruits}\nفروخته: {sold_fruits}")
         else:
             messagebox.showerror("خطا", f"«{fruit}» در انبار نیست!")
 
     # نمایش موجود
     def show_available():
-        show(f"🍏 موجود:\n{available_fruits}")
+        show(f" موجود:\n{available_fruits}")
 
     # نمایش فروخته‌شده
     def show_sold():
-        show(f"🧾 فروخته‌شده:\n{sold_fruits}")
+        show(f" فروخته‌شده:\n{sold_fruits}")
 
     # نمایش فروش‌نرفته (تفاضل)
     def show_unsold():
-        show(f"🚫 فروش‌نرفته:\n{available_fruits - sold_fruits}")
+        show(f" فروش‌نرفته:\n{available_fruits - sold_fruits}")
 
     # نمایش همه (اجتماع)
     def show_all():
-        show(f"🧺 همه:\n{available_fruits | sold_fruits}")
+        show(f" همه:\n{available_fruits | sold_fruits}")
 
     # ===== دکمه‌ها =====
     style = {"width": 22, "font": ("Tahoma", 10), "pady": 4,

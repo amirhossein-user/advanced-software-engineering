@@ -45,7 +45,7 @@ def add_fruit():
     entry.delete(0, tk.END)
 
     # نمایش پیام موفقیت و وضعیت جدید در کادر خروجی
-    show_output(f"✅ میوه «{fruit}» با موفقیت ثبت شد.\n\nموجودی فعلی: {available_fruits}")
+    show_output(f" میوه «{fruit}» با موفقیت ثبت شد.\n\nموجودی فعلی: {available_fruits}")
 
 # تابع فروش میوه
 def sell_fruit():
@@ -75,7 +75,7 @@ def sell_fruit():
         entry.delete(0, tk.END)
 
         # نمایش پیام موفقیت همراه با وضعیت جدید
-        show_output(f"💰 میوه «{fruit}» فروخته شد.\n\nموجودی: {available_fruits}\nفروخته‌شده‌ها: {sold_fruits}")
+        show_output(f" میوه «{fruit}» فروخته شد.\n\nموجودی: {available_fruits}\nفروخته‌شده‌ها: {sold_fruits}")
 
     else:
 
@@ -86,13 +86,13 @@ def sell_fruit():
 def show_available():
 
     # چاپ مجموعه موجود در کادر خروجی
-    show_output(f"🍏 میوه‌های موجود:\n{available_fruits}")
+    show_output(f" میوه‌های موجود:\n{available_fruits}")
 
 # تابع نمایش میوه‌های فروخته‌شده
 def show_sold():
 
     # چاپ مجموعه فروخته‌شده
-    show_output(f"🧾 میوه‌های فروخته‌شده:\n{sold_fruits}")
+    show_output(f" میوه‌های فروخته‌شده:\n{sold_fruits}")
 
 # تابع نمایش میوه‌های فروش‌نرفته (تفاضل مجموعه‌ها)
 def show_unsold():
@@ -101,7 +101,7 @@ def show_unsold():
     unsold = available_fruits - sold_fruits
 
     # چاپ نتیجه
-    show_output(f"🚫 میوه‌های فروش‌نرفته (تفاضل):\n{unsold}")
+    show_output(f" میوه‌های فروش‌نرفته (تفاضل):\n{unsold}")
 
 # تابع نمایش همه میوه‌ها (اجتماع مجموعه‌ها)
 def show_all():
@@ -110,7 +110,7 @@ def show_all():
     all_fruits = available_fruits | sold_fruits
 
     # چاپ نتیجه
-    show_output(f"🧺 همه میوه‌ها (اجتماع):\n{all_fruits}")
+    show_output(f" همه میوه‌ها (اجتماع):\n{all_fruits}")
 
 # ================== پنجره اصلی ==================
 
@@ -135,7 +135,7 @@ button_frame.pack(side=tk.LEFT, fill=tk.Y)
 button_frame.pack_propagate(False)
 
 # برچسب عنوان فروشگاه بالای دکمه‌ها
-title_label = tk.Label(button_frame, text="🍎 فروشگاه میوه", bg="#34495e", fg="white", font=("Tahoma", 14, "bold"))
+title_label = tk.Label(button_frame, text=" فروشگاه میوه", bg="#34495e", fg="white", font=("Tahoma", 14, "bold"))
 
 # قرار دادن برچسب در Frame
 title_label.pack(pady=15)
@@ -205,7 +205,7 @@ output_frame = tk.Frame(root, bg="#ecf0f1", padx=15, pady=15)
 output_frame.pack(side=tk.RIGHT, fill=tk.BOTH, expand=True)
 
 # برچسب عنوان کادر خروجی
-output_title = tk.Label(output_frame, text="📋 نتیجه عملیات", bg="#ecf0f1", font=("Tahoma", 13, "bold"))
+output_title = tk.Label(output_frame, text=" نتیجه عملیات", bg="#ecf0f1", font=("Tahoma", 13, "bold"))
 
 # قرار دادن برچسب
 output_title.pack(pady=5)
@@ -270,7 +270,7 @@ class ComFruitManager(tk.Frame):
         self.button_frame.pack_propagate(False)
 
         # برچسب عنوان بالای منو
-        tk.Label(self.button_frame, text="🍎 فروشگاه میوه",
+        tk.Label(self.button_frame, text=" فروشگاه میوه",
                  bg="#34495e", fg="white",
                  font=("Tahoma", 14, "bold")).pack(pady=15)
 
@@ -374,7 +374,7 @@ class ComFruitManager(tk.Frame):
         self.available_fruits.add(fruit)
 
         # نمایش نتیجه
-        self._show_output(f"✅ میوه «{fruit}» ثبت شد.\n\n"
+        self._show_output(f" میوه «{fruit}» ثبت شد.\n\n"
                           f"موجودی: {self.available_fruits}")
 
     # فروش میوه
@@ -398,7 +398,7 @@ class ComFruitManager(tk.Frame):
             self.sold_fruits.add(fruit)
 
             # نمایش موفقیت
-            self._show_output(f"💰 میوه «{fruit}» فروخته شد.\n\n"
+            self._show_output(f" میوه «{fruit}» فروخته شد.\n\n"
                               f"موجودی: {self.available_fruits}\n"
                               f"فروخته‌شده‌ها: {self.sold_fruits}")
 
@@ -409,21 +409,21 @@ class ComFruitManager(tk.Frame):
 
     # نمایش موجود
     def _show_available(self):
-        self._show_output(f"🍏 میوه‌های موجود:\n{self.available_fruits}")
+        self._show_output(f" میوه‌های موجود:\n{self.available_fruits}")
 
     # نمایش فروخته‌شده
     def _show_sold(self):
-        self._show_output(f"🧾 میوه‌های فروخته‌شده:\n{self.sold_fruits}")
+        self._show_output(f" میوه‌های فروخته‌شده:\n{self.sold_fruits}")
 
     # نمایش فروش‌نرفته با عملگر تفاضل
     def _show_unsold(self):
         unsold = self.available_fruits - self.sold_fruits
-        self._show_output(f"🚫 میوه‌های فروش‌نرفته (تفاضل):\n{unsold}")
+        self._show_output(f" میوه‌های فروش‌نرفته (تفاضل):\n{unsold}")
 
     # نمایش همه با عملگر اجتماع
     def _show_all(self):
         all_fruits = self.available_fruits | self.sold_fruits
-        self._show_output(f"🧺 همه میوه‌ها (اجتماع):\n{all_fruits}")
+        self._show_output(f" همه میوه‌ها (اجتماع):\n{all_fruits}")
 
     # خروج از برنامه
     def _exit_app(self):
@@ -440,7 +440,7 @@ class ComFruitManager(tk.Frame):
         self.available_fruits.add(fruit)
 
         # بروزرسانی خروجی
-        self._show_output(f"✅ میوه «{fruit}» اضافه شد (از API).")
+        self._show_output(f" میوه «{fruit}» اضافه شد (از API).")
 
     # متد عمومی برای دریافت لیست موجودی
     def get_available(self):
